@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: hsl(233, 47%, 7%);
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: hsl(244, 37%, 16%);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 2rem;
+}
+.container .details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  width: 50%;
+  padding: 1rem 4rem;
+}
+.container .details h1 {
+  font-family: "Lexend Deca", sans-serif;
+  color: hsl(0, 0%, 100%);
+  font-size: clamp(1.9rem, 2vw, 2.3rem);
+  max-width: 480px;
+}
+.container .details h1 span {
+  color: hsl(277, 64%, 61%);
+}
+.container .details p {
+  color: hsla(0, 0%, 100%, 0.75);
+  line-height: 1.5;
+  font-weight: 300;
+  max-width: 400px;
+}
+.container .details .stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: clamp(1rem, 3vw, 4rem);
+}
+.container .details .stats .stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+.container .details .stats .stat h2 {
+  font-family: "Inter", sans-serif;
+  color: hsl(0, 0%, 100%);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.container .details .stats .stat p {
+  color: hsla(0, 0%, 100%, 0.6);
+  text-transform: uppercase;
+  font-family: "Lexend Deca", sans-serif;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  font-weight: 200;
+}
+.container .image {
+  position: relative;
+  width: 50%;
+}
+.container .image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsla(277, 82%, 35%, 0.55);
+}
+.container .image picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 900px) {
+  .container {
+    flex-direction: column-reverse;
+  }
+  .container .details {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: 4rem 1rem;
+  }
+  .container .details .stats {
+    justify-content: center;
+    flex-direction: column;
+  }
+  .container .image {
+    width: 100%;
+  }
+}/*# sourceMappingURL=style.css.map */
